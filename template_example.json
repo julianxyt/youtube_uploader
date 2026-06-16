@@ -1,0 +1,11 @@
+{
+  "description_template": "{per_video_description}\n\n────────────────────────────────\n\n📌 Subscribe for more:  https://www.youtube.com/@yourchannel\n🐦 Twitter/X:           https://twitter.com/yourhandle\n💬 Discord:             https://discord.gg/yourserver\n\n────────────────────────────────\n#analysis #finance #markets",
+  "default_tags": [
+    "analysis",
+    "markets",
+    "finance"
+  ],
+  "category_id": "25",
+  "privacy_status": "private",
+  "default_language": "en"
+}
